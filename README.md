@@ -21,6 +21,23 @@ AI-Enabled Cybersecurity Student | OSINT | Digital Risk | Automation
 - OSINT analysis and reporting
 - Cybersecurity investigation workflows
 
+## 🔬 Current Labs
+
+- OSINT investigation workflows
+- Linux automation experiments
+- Cybersecurity tool testing in Kali Linux
+
+## 🧠 Skills in Progress
+
+- Bash scripting
+- OSINT methodology
+- Digital risk analysis
+- Linux command line mastery
+
+## 🚧 Active Projects
+
+- Cyber-Ambitions — building structured cybersecurity lab workflows
+
 ## Links
 
 LinkedIn: https://www.linkedin.com/in/lisa-hollingsworth-0b3457292
