@@ -1,16 +1,27 @@
-## Hi there 👋
+# Avid Ambitions Cyber
 
-<!--
-**Epicthillme35/Epicthillme35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI-Enabled Cybersecurity Student | OSINT | Digital Risk | Automation
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔎 Build OSINT workflows and investigation tooling
+- 🐧 Automate Linux tasks using Bash and Git
+- 🛡️ Develop cybersecurity labs and investigative workflows
+- 📊 Data organization and analysis for digital investigations
+
+## Featured Projects
+
+- Cyber-Ambitions — cybersecurity tools, OSINT workflows, and Linux automation labs
+- linux-tools — my OSINT toolbox and scripts
+
+## Current Focus
+
+- Linux CLI mastery
+- Automation scripting
+- OSINT analysis and reporting
+- Cybersecurity investigation workflows
+
+## Links
+
+LinkedIn: https://www.linkedin.com/in/lisa-hollingsworth-0b3457292
+
